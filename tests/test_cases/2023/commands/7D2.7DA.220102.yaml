@@ -1,0 +1,32 @@
+command_id: 7D2.7DA.220102
+test_cases:
+- expected_values:
+    RX_KEY_CYCLE: 2875
+  response: |-
+    7DA100A6201020B3B00
+    7DA211290B401000000
+- expected_values:
+    RX_KEY_CYCLE: 2876
+  response: |-
+    7DA100A6201020B3C00
+    7DA210122D001000000
+- expected_values:
+    RX_KEY_CYCLE: 2877
+  response: |-
+    7DA100A6201020B3D00
+    7DA2101250E01000000
+- expected_values:
+    RX_KEY_CYCLE: 2878
+  response: |-
+    7DA100A6201020B3E00
+    7DA2103A1BA01000000
+- expected_values:
+    RX_KEY_CYCLE: 2881
+  response: |-
+    7DA100A6201020B4100
+    7DA21012F8D01000000
+- expected_values:
+    RX_KEY_CYCLE: 2883
+  response: |-
+    7DA100A6201020B4300
+    7DA21011DB201000000

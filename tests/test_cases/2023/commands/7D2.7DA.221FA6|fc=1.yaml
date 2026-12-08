@@ -1,0 +1,11 @@
+command_id: 7D2.7DA.221FA6|fc=1
+test_cases:
+- expected_values:
+    RX_ODO_1FA6: 132937.4
+  response: 7DA07621FA6001448DE
+- expected_values:
+    RX_ODO_1FA6: 132991.8
+  response: 7DA07621FA600144AFE
+- expected_values:
+    RX_ODO_1FA6: 132994.7
+  response: 7DA07621FA600144B1B

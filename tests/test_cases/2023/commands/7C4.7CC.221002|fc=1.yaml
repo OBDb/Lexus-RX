@@ -1,0 +1,11 @@
+command_id: 7C4.7CC.221002|fc=1
+test_cases:
+- expected_values:
+    RX_AAT_7C4_V2: 17.91
+  response: 7CC0562100206FF
+- expected_values:
+    RX_AAT_7C4_V2: 17.99
+  response: 7CC056210020707
+- expected_values:
+    RX_AAT_7C4_V2: 33.67
+  response: 7CC056210020D27
