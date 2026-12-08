@@ -398,8 +398,8 @@ unsupported_commands_by_ecu:
   - 7B0.7B8.21A1
   - 7B0.7B8.21A3
   - 7B0.7B8.221006
-  - 7B0.7B8.221045
-  - 7B0.7B8.22104C
+  - 7B0.7B8.221045|fc=1:RX_EPB
+  - 7B0.7B8.22104C|fc=1:RX_BRAKE_STROKE
   "7B1":
   - 7B1.221026
   - 7B1.7B9.220103

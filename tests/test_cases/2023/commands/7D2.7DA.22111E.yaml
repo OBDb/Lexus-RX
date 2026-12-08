@@ -1,0 +1,14 @@
+command_id: 7D2.7DA.22111E
+test_cases:
+- expected_values:
+    RX_DC_DC_CONV_HIGH_SIDE_V: 295.89841
+  response: 7DA0562111E0978
+- expected_values:
+    RX_DC_DC_CONV_HIGH_SIDE_V: 311.40134
+  response: 7DA0562111E09F7
+- expected_values:
+    RX_DC_DC_CONV_HIGH_SIDE_V: 313.11032
+  response: 7DA0562111E0A05
+- expected_values:
+    RX_DC_DC_CONV_HIGH_SIDE_V: 348.26657
+  response: 7DA0562111E0B25

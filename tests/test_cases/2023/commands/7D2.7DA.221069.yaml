@@ -1,0 +1,10 @@
+command_id: 7D2.7DA.221069
+test_cases:
+- expected_values:
+    RX_MOTOR_REGENERATIVE: -184.125
+    RX_MOTOR_REGENERATIVE_BREAK: -154.25
+  response: 7DA076210697A3F7B2E
+- expected_values:
+    RX_MOTOR_REGENERATIVE: 0
+    RX_MOTOR_REGENERATIVE_BREAK: 0
+  response: 7DA0762106980008000

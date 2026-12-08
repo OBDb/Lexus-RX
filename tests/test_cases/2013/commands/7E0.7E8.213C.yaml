@@ -1,0 +1,72 @@
+command_id: 7E0.7E8.213C
+test_cases:
+- expected_values:
+    RX_INJ_DUR_CYL_1: 0
+    RX_INJ_VOL_CYL_1: 0
+    RX_TOT_FT_1: 0.496
+  response: |-
+    7E81008613C00000000
+    7E82180800000000000
+- expected_values:
+    RX_INJ_DUR_CYL_1: 1772
+    RX_INJ_VOL_CYL_1: 2.047
+    RX_TOT_FT_1: 0.496
+  response: |-
+    7E81008613C081806EC
+    7E8217F870000000000
+- expected_values:
+    RX_INJ_DUR_CYL_1: 1845
+    RX_INJ_VOL_CYL_1: 2.047
+    RX_TOT_FT_1: 0.496
+  response: |-
+    7E81008613C08A10735
+    7E8217D7F0000000000
+- expected_values:
+    RX_INJ_DUR_CYL_1: 2047
+    RX_INJ_VOL_CYL_1: 2.047
+    RX_TOT_FT_1: 0.496
+  response: |-
+    7E81008613C090407FF
+    7E82185870000000000
+- expected_values:
+    RX_INJ_DUR_CYL_1: 2091
+    RX_INJ_VOL_CYL_1: 2.047
+    RX_TOT_FT_1: 0.496
+  response: |-
+    7E81008613C0A8F082B
+    7E821807F0000000000
+- expected_values:
+    RX_INJ_DUR_CYL_1: 2166
+    RX_INJ_VOL_CYL_1: 2.047
+    RX_TOT_FT_1: 0.496
+  response: |-
+    7E81008613C0C560876
+    7E821908D0000000000
+- expected_values:
+    RX_INJ_DUR_CYL_1: 2962
+    RX_INJ_VOL_CYL_1: 2.047
+    RX_TOT_FT_1: 0.496
+  response: |-
+    7E81008613C11FF0B92
+    7E82180800000000000
+- expected_values:
+    RX_INJ_DUR_CYL_1: 3132
+    RX_INJ_VOL_CYL_1: 2.047
+    RX_TOT_FT_1: 0.496
+  response: |-
+    7E81008613C13170C3C
+    7E8218F930000000000
+- expected_values:
+    RX_INJ_DUR_CYL_1: 9974
+    RX_INJ_VOL_CYL_1: 2.047
+    RX_TOT_FT_1: 0.496
+  response: |-
+    7E81008613C466F26F6
+    7E8218D8D0000000000
+- expected_values:
+    RX_INJ_DUR_CYL_1: 9927
+    RX_INJ_VOL_CYL_1: 2.047
+    RX_TOT_FT_1: 0.496
+  response: |-
+    7E81008613C480326C7
+    7E82186840000000000

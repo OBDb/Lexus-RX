@@ -1,0 +1,8 @@
+command_id: 7D2.7DA.22111C
+test_cases:
+- expected_values:
+    RX_DC_DC_CONV_OUTPUT: 36.71875
+  response: 7DA0462111C2F
+- expected_values:
+    RX_DC_DC_CONV_OUTPUT: 63.28125
+  response: 7DA0462111C51

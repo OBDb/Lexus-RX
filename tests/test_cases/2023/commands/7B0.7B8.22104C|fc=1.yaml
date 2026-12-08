@@ -1,0 +1,26 @@
+command_id: 7B0.7B8.22104C|fc=1
+test_cases:
+- expected_values:
+    RX_BRAKE_STROKE: 0
+  response: 7B80462104C00
+- expected_values:
+    RX_BRAKE_STROKE: 1
+  response: 7B80462104C01
+- expected_values:
+    RX_BRAKE_STROKE: 3
+  response: 7B80462104C03
+- expected_values:
+    RX_BRAKE_STROKE: 7
+  response: 7B80462104C07
+- expected_values:
+    RX_BRAKE_STROKE: 17
+  response: 7B80462104C11
+- expected_values:
+    RX_BRAKE_STROKE: 20
+  response: 7B80462104C14
+- expected_values:
+    RX_BRAKE_STROKE: 23
+  response: 7B80462104C17
+- expected_values:
+    RX_BRAKE_STROKE: 24
+  response: 7B80462104C18
