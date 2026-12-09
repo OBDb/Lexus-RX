@@ -1,0 +1,16 @@
+command_id: 7E0.7E8.213C
+test_cases:
+- expected_values:
+    RX_INJ_DUR_CYL_1: 2615
+    RX_INJ_VOL_CYL_1: 2.047
+    RX_TOT_FT_1: 0.496
+  response: |-
+    7E81008613C0FA50A37
+    7E82180800000000000
+- expected_values:
+    RX_INJ_DUR_CYL_1: 3596
+    RX_INJ_VOL_CYL_1: 2.047
+    RX_TOT_FT_1: 0.496
+  response: |-
+    7E81008613C17650E0C
+    7E82180800000000000
