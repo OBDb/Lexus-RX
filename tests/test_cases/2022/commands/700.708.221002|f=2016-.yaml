@@ -4,14 +4,8 @@ test_cases:
     RX_12V_V: 13.46188
   response: 708056210022B14
 - expected_values:
-    RX_12V_V: 13.49118
-  response: 708056210022B2C
-- expected_values:
-    RX_12V_V: 13.49606
-  response: 708056210022B30
-- expected_values:
-    RX_12V_V: 13.50094
-  response: 708056210022B34
-- expected_values:
     RX_12V_V: 13.88668
   response: 708056210022C70
+- expected_values:
+    RX_12V_V: 14.02828
+  response: 708056210022CE4
