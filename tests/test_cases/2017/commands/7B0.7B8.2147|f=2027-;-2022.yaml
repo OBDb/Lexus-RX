@@ -1,0 +1,56 @@
+command_id: 7B0.7B8.2147|f=2027-;-2022
+test_cases:
+- expected_values:
+    RX_LAT_G: 0
+    RX_LNG_G: 0
+    RX_STEER_ANGLE: -91.7
+    RX_YAW_RATE3: -6
+  response: 7B807614700007A7C6B
+- expected_values:
+    RX_LAT_G: 0
+    RX_LNG_G: 0
+    RX_STEER_ANGLE: -0.1
+    RX_YAW_RATE3: 0
+  response: 7B80761470000807FFF
+- expected_values:
+    RX_LAT_G: 0
+    RX_LNG_G: 0
+    RX_STEER_ANGLE: 0
+    RX_YAW_RATE3: 0
+  response: 7B80761470000808000
+- expected_values:
+    RX_LAT_G: 0
+    RX_LNG_G: 0.02
+    RX_STEER_ANGLE: 491.2
+    RX_YAW_RATE3: 0
+  response: 7B80761470001809330
+- expected_values:
+    RX_LAT_G: 0
+    RX_LNG_G: -0.1
+    RX_STEER_ANGLE: -490.5
+    RX_YAW_RATE3: 12
+  response: 7B807614700FB8C6CD7
+- expected_values:
+    RX_LAT_G: 0
+    RX_LNG_G: -0.02
+    RX_STEER_ANGLE: -491.6
+    RX_YAW_RATE3: -16
+  response: 7B807614700FF706CCC
+- expected_values:
+    RX_LAT_G: 0.4
+    RX_LNG_G: -0.04
+    RX_STEER_ANGLE: 407.3
+    RX_YAW_RATE3: 45
+  response: 7B807614714FEAD8FE9
+- expected_values:
+    RX_LAT_G: -0.3
+    RX_LNG_G: -0.14
+    RX_STEER_ANGLE: -493.4
+    RX_YAW_RATE3: -41
+  response: 7B8076147F1F9576CBA
+- expected_values:
+    RX_LAT_G: -0.02
+    RX_LNG_G: 0
+    RX_STEER_ANGLE: 432.7
+    RX_YAW_RATE3: -12
+  response: 7B8076147FF007490E7
