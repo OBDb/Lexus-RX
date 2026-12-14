@@ -7,5 +7,5 @@ test_cases:
     RX_12V_V: 13.73532
   response: 708056210022BF4
 - expected_values:
-    RX_12V_V: 13.76461
-  response: 708056210022C0C
+    RX_12V_V: 13.74996
+  response: 708056210022C00
