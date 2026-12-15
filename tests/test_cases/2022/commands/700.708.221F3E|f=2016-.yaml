@@ -12,3 +12,6 @@ test_cases:
 - expected_values:
     RX_CAT_T_BANK_1_SENSOR_2: 156.1
   response: 70805621F3E07A9
+- expected_values:
+    RX_CAT_T_BANK_1_SENSOR_2: 397.3
+  response: 70805621F3E1115

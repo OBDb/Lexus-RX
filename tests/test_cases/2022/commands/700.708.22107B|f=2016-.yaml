@@ -1,6 +1,14 @@
 command_id: 700.708.22107B|f=2016-
 test_cases:
 - expected_values:
+    RX_EOT: 5
+  response: |-
+    708102262107B000004
+    708219D0101CA7F1686
+    70822857F8C7E938158
+    70823805D8005000073
+    708242D52522B2B0000
+- expected_values:
     RX_EOT: 56
   response: |-
     708102262107B000004

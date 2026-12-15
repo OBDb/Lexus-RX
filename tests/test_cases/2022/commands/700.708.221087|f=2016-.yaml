@@ -7,6 +7,9 @@ test_cases:
     RX_INTAKE_VVT_CHANGE_ANGLE_BANK_1: 29.96648
   response: 708056210870BFD
 - expected_values:
+    RX_INTAKE_VVT_CHANGE_ANGLE_BANK_1: 29.97624
+  response: 708056210870BFE
+- expected_values:
     RX_INTAKE_VVT_CHANGE_ANGLE_BANK_1: 30.05436
   response: 708056210870C06
 - expected_values:

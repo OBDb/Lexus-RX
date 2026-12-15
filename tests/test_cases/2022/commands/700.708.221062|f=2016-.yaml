@@ -4,6 +4,9 @@ test_cases:
     RX_EXHAUST_VVT_OCV_CONTROL_DUTY: 11.3283
   response: '708056210620740'
 - expected_values:
+    RX_EXHAUST_VVT_OCV_CONTROL_DUTY: 35.64508
+  response: 7080562106216D0
+- expected_values:
     RX_EXHAUST_VVT_OCV_CONTROL_DUTY: 42.6154
   response: 708056210621B46
 - expected_values:

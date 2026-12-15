@@ -20,3 +20,8 @@ test_cases:
   response: |-
     70810086210A50001D8
     7082100D50000000000
+- expected_values:
+    RX_MISFIRE_COUNT: 0
+  response: |-
+    70810086210A5000217
+    7082100C50000000000
