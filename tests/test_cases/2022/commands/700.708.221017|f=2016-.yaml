@@ -12,3 +12,6 @@ test_cases:
 - expected_values:
     RX_INJ_VOL: 1.28812
   response: 70805621017101A
+- expected_values:
+    RX_INJ_VOL: 1.38781
+  response: '708056210171159'

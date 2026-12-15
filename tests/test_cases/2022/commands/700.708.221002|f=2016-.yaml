@@ -1,11 +1,11 @@
 command_id: 700.708.221002|f=2016-
 test_cases:
 - expected_values:
-    RX_12V_V: 13.46188
-  response: 708056210022B14
+    RX_12V_V: 12.56344
+  response: '708056210022834'
 - expected_values:
-    RX_12V_V: 13.73532
-  response: 708056210022BF4
+    RX_12V_V: 13.74508
+  response: 708056210022BFC
 - expected_values:
     RX_12V_V: 13.74996
   response: 708056210022C00

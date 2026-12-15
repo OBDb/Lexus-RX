@@ -4,3 +4,7 @@ test_cases:
     RX_AIR_MIX_SERVO_ACT_D: 37
     RX_AIR_MIX_SERVO_TARG_D: 37
   response: 7CC0661412525059E
+- expected_values:
+    RX_AIR_MIX_SERVO_ACT_D: 42
+    RX_AIR_MIX_SERVO_TARG_D: 42
+  response: 7CC0661412A2A059E

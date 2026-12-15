@@ -13,5 +13,8 @@ test_cases:
     RX_INJECTOR_PORT: 3.531
   response: 708056210180DCB
 - expected_values:
+    RX_INJECTOR_PORT: 4.089
+  response: 708056210180FF9
+- expected_values:
     RX_INJECTOR_PORT: 4.194
   response: '708056210181062'
