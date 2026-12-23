@@ -1,0 +1,26 @@
+command_id: 750.2130|t=96,e=2A,ta=2A,fc=1,f=2020
+test_cases:
+- expected_values:
+    RX_TIRE_P_1: 2.2931
+    RX_TIRE_P_2: 2.18966
+    RX_TIRE_P_3: 2.25862
+    RX_TIRE_P_4: 2.36207
+  response: |-
+    7582A10076130A29CA0
+    7582A21A60000000000
+- expected_values:
+    RX_TIRE_P_1: 2.51724
+    RX_TIRE_P_2: 2.43103
+    RX_TIRE_P_3: 2.5
+    RX_TIRE_P_4: 2.62069
+  response: |-
+    7582A10076130AFAAAE
+    7582A21B50000000000
+- expected_values:
+    RX_TIRE_P_1: 2.60345
+    RX_TIRE_P_2: 2.48276
+    RX_TIRE_P_3: 2.56897
+    RX_TIRE_P_4: 2.67241
+  response: |-
+    7582A10076130B4ADB2
+    7582A21B80000000000
