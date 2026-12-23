@@ -1,0 +1,14 @@
+command_id: 7B0.7B8.221006|f=2020
+test_cases:
+- expected_values:
+    RX_MASTER_CYL_SENSOR_T: 41
+  response: 7B8056210067900
+- expected_values:
+    RX_MASTER_CYL_SENSOR_T: 47
+  response: 7B8056210067F00
+- expected_values:
+    RX_MASTER_CYL_SENSOR_T: 48
+  response: 7B8056210068000
+- expected_values:
+    RX_MASTER_CYL_SENSOR_T: 56
+  response: 7B8056210068800

@@ -1,0 +1,12 @@
+command_id: 7C0.7C8.2112|f=2020
+test_cases:
+- expected_values:
+    RX_DEBUG_7C0_12_B1: 32
+  response: |-
+    7C8100A611200200007
+    7C82100000000000000
+- expected_values:
+    RX_DEBUG_7C0_12_B1: 0
+  response: |-
+    7C8100A611200000007
+    7C82100000000000000

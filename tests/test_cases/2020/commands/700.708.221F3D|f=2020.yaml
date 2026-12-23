@@ -1,0 +1,8 @@
+command_id: 700.708.221F3D|f=2020
+test_cases:
+- expected_values:
+    RX_CAT_T_BANK_2_SENSOR_1: 121
+  response: 70805621F3D064A
+- expected_values:
+    RX_CAT_T_BANK_2_SENSOR_1: 796.1
+  response: 70805621F3D20A9

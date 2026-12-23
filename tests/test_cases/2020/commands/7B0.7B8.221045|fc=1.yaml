@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     RX_EPB: APPLIED
   response: 7B8056210450000
+- expected_values:
+    RX_EPB: RELEASED
+  response: 7B8056210450202

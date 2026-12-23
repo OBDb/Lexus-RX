@@ -1,0 +1,8 @@
+command_id: 780.788.2104|f=2020
+test_cases:
+- expected_values:
+    RX_DEBUG_780_04_B3: 2
+  response: '78806610402040202'
+- expected_values:
+    RX_DEBUG_780_04_B3: 1
+  response: '78806610402040201'
