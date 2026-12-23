@@ -92,7 +92,8 @@
   ]},
 { "hdr": "700", "rax": "708", "cmd": {"22": "107B"}, "freq": 1, "filter": { "from": 2016 }, "dbgfilter": { "to": 2016, "years": [2018, 2019, 2021], "from": 2024 },
   "signals": [
-    {"id": "RX_EOT", "path": "Engine", "fmt": {"bix": 192, "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Intake air temperature", "suggestedMetric": "intakeAirTemperature"}
+    {"id": "RX_ECT_ECM", "path": "Engine", "fmt": {"bix": 184, "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Engine coolant temperature, ECM"},
+    {"id": "RX_EOT",     "path": "Engine", "fmt": {"bix": 192, "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Intake air temperature",          "suggestedMetric": "intakeAirTemperature"}
   ]},
 { "hdr": "700", "rax": "708", "cmd": {"22": "1084"}, "freq": 1, "filter": { "from": 2016 }, "dbgfilter": { "to": 2016, "years": [2018, 2019, 2021], "from": 2024 },
   "signals": [
@@ -152,7 +153,7 @@
   ]},
 { "hdr": "700", "rax": "708", "cmd": {"22": "10CD"}, "freq": 1, "filter": { "from": 2016 }, "dbgfilter": { "to": 2019, "years": [2021, 2024], "from": 2027 },
   "signals": [
-    {"id": "RX_LFPS", "path": "Fuel", "fmt": { "len": 16, "max": 3276, "min": -3276, "div": 10, "sign": true, "unit": "kilopascal" }, "name": "Low fuel pressure sensor"}
+    {"id": "RX_LFPS", "path": "Fuel", "fmt": { "len": 16, "max": 3276.7, "min": -3276.8, "div": 10, "add": -3276.8, "unit": "kilopascal" }, "name": "Low fuel pressure sensor"}
   ]},
 { "hdr": "700", "rax": "708", "cmd": {"22": "15FA"}, "freq": 1, "filter": { "from": 2016 }, "dbgfilter": { "to": 2016, "years": [2018, 2019, 2021], "from": 2023 },
   "signals": [
@@ -178,9 +179,17 @@
   "signals": [
     {"id": "RX_CAT_T_BANK_1_SENSOR_1", "path": "Engine", "fmt": { "len": 16, "max": 6513.5, "min": -40, "div": 10, "add": -40, "unit": "celsius" }, "name": "Catalyst temperature, bank 1 sensor 1"}
   ]},
+{ "hdr": "700", "rax": "708", "cmd": {"22": "1F3D"}, "freq": 30, "filter": { "years": [2020] },
+  "signals": [
+    {"id": "RX_CAT_T_BANK_2_SENSOR_1", "path": "Engine", "fmt": { "len": 16, "max": 6513.5, "min": -40, "div": 10, "add": -40, "unit": "celsius" }, "name": "Catalyst temperature, bank 2 sensor 1", "description": "ECM estimate."}
+  ]},
 { "hdr": "700", "rax": "708", "cmd": {"22": "1F3E"}, "freq": 1, "filter": { "from": 2016 }, "dbgfilter": { "to": 2016, "years": [2018, 2019, 2021, 2024], "from": 2027 },
   "signals": [
     {"id": "RX_CAT_T_BANK_1_SENSOR_2", "path": "Engine", "fmt": { "len": 16, "max": 6513.5, "min": -40, "div": 10, "add": -40, "unit": "celsius" }, "name": "Catalyst temperature, bank 1 sensor 2"}
+  ]},
+{ "hdr": "700", "rax": "708", "cmd": {"22": "1F3F"}, "freq": 30, "filter": { "years": [2020] },
+  "signals": [
+    {"id": "RX_CAT_T_BANK_2_SENSOR_2", "path": "Engine", "fmt": { "len": 16, "max": 6513.5, "min": -40, "div": 10, "add": -40, "unit": "celsius" }, "name": "Catalyst temperature, bank 2 sensor 2", "description": "ECM estimate."}
   ]},
 { "hdr": "700", "rax": "708", "cmd": {"22": "1F46"}, "freq": 1, "filter": { "from": 2016 }, "dbgfilter": { "to": 2019, "years": [2021, 2024], "from": 2027 },
   "signals": [
@@ -194,6 +203,7 @@
   "signals": [
     {"id": "RX_HFP_TARGET",        "path": "Fuel", "fmt": {"bix": 8,  "len": 16, "max": 655350, "mul": 10, "unit": "kilopascal" }, "name": "High fuel pressure, target"},
     {"id": "RX_HFP_ACTUAL",        "path": "Fuel", "fmt": {"bix": 24, "len": 16, "max": 655350, "mul": 10, "unit": "kilopascal" }, "name": "High fuel pressure, actual"},
+    {"id": "RX_LFP_TARGET",        "path": "Fuel", "fmt": {"bix": 48, "len": 16, "max": 655350, "mul": 10, "unit": "kilopascal" }, "name": "Low fuel pressure, target"},
     {"id": "RX_LOW_FUEL_PRESSURE", "path": "Fuel", "fmt": {"bix": 64, "len": 16, "max": 655350, "mul": 10, "unit": "kilopascal" }, "name": "Low fuel pressure"}
   ]},
 { "hdr": "700", "rax": "708", "cmd": {"22": "2827"}, "freq": 1, "filter": { "from": 2023 }, "dbgfilter": { "to": 2024, "from": 2027 },
@@ -228,6 +238,13 @@
 { "hdr": "701", "rax": "709", "cmd": {"22": "1627"}, "freq": 1, "filter": { "from": 2016 }, "dbgfilter": { "to": 2016, "years": [2018, 2019, 2021], "from": 2024 },
   "signals": [
     {"id": "RX_ATF_T_PAN_GEN3", "path": "Transmission", "fmt": { "len": 16, "max": 215, "min": -40, "div": 256, "add": -40, "unit": "celsius" }, "name": "Transmission fluid temperature, pan", "suggestedMetric": "transmissionFluidTemperature"}
+  ]},
+{ "hdr": "750", "rax": "758", "eax": "2A", "tst": "2A", "tmo": "96", "fcm1": true, "cmd": {"21": "16"}, "freq": 30, "filter": { "years": [2020] },
+  "signals": [
+    {"id": "RX_TIRE_T_1", "path": "Tires", "fmt": {           "len": 8, "max": 215, "min": -40, "add": -40, "nullmin": -40, "unit": "celsius" }, "name": "Tire temperature, slot 1", "description": "Sensor slot only. Wheel position is unknown."},
+    {"id": "RX_TIRE_T_2", "path": "Tires", "fmt": {"bix": 8,  "len": 8, "max": 215, "min": -40, "add": -40, "nullmin": -40, "unit": "celsius" }, "name": "Tire temperature, slot 2", "description": "Sensor slot only. Wheel position is unknown."},
+    {"id": "RX_TIRE_T_3", "path": "Tires", "fmt": {"bix": 16, "len": 8, "max": 215, "min": -40, "add": -40, "nullmin": -40, "unit": "celsius" }, "name": "Tire temperature, slot 3", "description": "Sensor slot only. Wheel position is unknown."},
+    {"id": "RX_TIRE_T_4", "path": "Tires", "fmt": {"bix": 24, "len": 8, "max": 215, "min": -40, "add": -40, "nullmin": -40, "unit": "celsius" }, "name": "Tire temperature, slot 4", "description": "Sensor slot only. Wheel position is unknown."}
   ]},
 { "hdr": "7B0", "rax": "7B8", "cmd": {"21": "03"}, "freq": 0.25, "filter": { "to": 2022, "from": 2027 }, "dbgfilter": { "to": 2005, "years": [2007, 2008, 2009, 2011, 2012, 2014, 2016, 2018, 2019, 2020, 2021] },
   "signals": [
@@ -336,16 +353,37 @@
     {"id": "RX_ACCUMULATOR_OPEN",       "path": "Engine",      "fmt": {"bix": 16, "len": 1, "max": 1, "unit": "noyes" }, "name": "Accumulator open"},
     {"id": "RX_HV_COMM_OPEN",           "path": "Engine",      "fmt": {"bix": 17, "len": 1, "max": 1, "unit": "noyes" }, "name": "Hydraulic valve, communication open"}
   ]},
+{ "hdr": "7B0", "rax": "7B8", "cmd": {"22": "1006"}, "freq": 30, "filter": { "years": [2020] },
+  "signals": [
+    {"id": "RX_MASTER_CYL_SENSOR_T", "path": "Brakes", "fmt": { "len": 8, "max": 175, "min": -80, "add": -80, "unit": "celsius" }, "name": "Master cylinder pressure sensor temperature", "description": "Likely sensor location based on the brake ECU data list and related vehicles."}
+  ]},
 { "hdr": "7B0", "rax": "7B8", "fcm1": true, "cmd": {"22": "1045"}, "freq": 5, "dbgfilter": { "to": 2019, "years": [2021], "from": 2024 },
   "signals": [
     {"id": "RX_EPB", "path": "Brakes", "name": "Parking brake actuator status", "fmt": {"len": 8, "map": {
-          "0": { "description": "Applied", "value": "APPLIED" }
+          "0": { "description": "Applied",  "value": "APPLIED" },
+          "2": { "description": "Released", "value": "RELEASED" }
         }}
     }
   ]},
 { "hdr": "7B0", "rax": "7B8", "fcm1": true, "cmd": {"22": "104C"}, "freq": 1, "dbgfilter": { "to": 2022, "from": 2024 },
   "signals": [
     {"id": "RX_BRAKE_STROKE", "path": "Control", "fmt": { "len": 8, "max": 255, "unit": "millimeters" }, "name": "Brake pedal stroke"}
+  ]},
+{ "hdr": "7C0", "rax": "7C8", "cmd": {"21": "13"}, "freq": 30, "filter": { "years": [2020] },
+  "signals": [
+    {"id": "RX_CLUSTER_SUPPLY_V", "path": "Battery", "fmt": { "len": 8, "max": 25.5, "div": 10, "unit": "volts" }, "name": "Cluster supply voltage"}
+  ]},
+{ "hdr": "7C0", "rax": "7C8", "cmd": {"21": "21"}, "freq": 30, "filter": { "years": [2020] },
+  "signals": [
+    {"id": "RX_CLUSTER_SPEED", "path": "Movement", "fmt": { "len": 8, "max": 255, "unit": "kilometersPerHour" }, "name": "Cluster vehicle speed"}
+  ]},
+{ "hdr": "7C0", "rax": "7C8", "cmd": {"21": "23"}, "freq": 30, "filter": { "years": [2020] },
+  "signals": [
+    {"id": "RX_CLUSTER_COOLANT_T", "path": "Engine", "fmt": { "len": 8, "max": 127.5, "div": 2, "unit": "celsius" }, "name": "Cluster-reported engine coolant temperature"}
+  ]},
+{ "hdr": "7C0", "rax": "7C8", "cmd": {"21": "29"}, "freq": 30, "filter": { "years": [2020] },
+  "signals": [
+    {"id": "RX_CLUSTER_FUEL_INPUT", "path": "Fuel", "fmt": { "len": 8, "max": 127.5, "div": 2, "unit": "liters" }, "name": "Cluster fuel input estimate", "description": "Instantaneous sender estimate. Brief zero readings can occur with fuel remaining."}
   ]},
 { "hdr": "7C4", "cmd": {"21": "43"}, "freq": 1, "filter": { "from": 2009 }, "dbgfilter": { "to": 2009, "years": [2011, 2012, 2014, 2016, 2018, 2019, 2021], "from": 2023 },
   "signals": [

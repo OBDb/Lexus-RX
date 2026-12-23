@@ -1,6 +1,7 @@
 command_id: 700.708.22107B|f=2016-
 test_cases:
 - expected_values:
+    RX_ECT_ECM: 78
     RX_EOT: 15
   response: |-
     708102262107B000003
@@ -9,6 +10,7 @@ test_cases:
     7082380758006000076
     7082437504B33330000
 - expected_values:
+    RX_ECT_ECM: 80
     RX_EOT: 20
   response: |-
     708102262107B000003
@@ -17,6 +19,7 @@ test_cases:
     70823803F8007000078
     708243C505033330000
 - expected_values:
+    RX_ECT_ECM: 81
     RX_EOT: 20
   response: |-
     708102262107B000003
@@ -25,6 +28,7 @@ test_cases:
     708238000800D000079
     708243C505033330608
 - expected_values:
+    RX_ECT_ECM: 93
     RX_EOT: 17
   response: |-
     708102262107B000003
@@ -33,6 +37,7 @@ test_cases:
     708238038800D000085
     708243952523333039D
 - expected_values:
+    RX_ECT_ECM: 91
     RX_EOT: 19
   response: |-
     708102262107B000003
@@ -41,6 +46,7 @@ test_cases:
     7082380598006000083
     708243B555533330260
 - expected_values:
+    RX_ECT_ECM: 90
     RX_EOT: 18
   response: |-
     708102262107B000003
@@ -49,6 +55,7 @@ test_cases:
     7082380587FFF000082
     708243A555533330000
 - expected_values:
+    RX_ECT_ECM: 92
     RX_EOT: 19
   response: |-
     708102262107B000003
@@ -57,6 +64,7 @@ test_cases:
     7082380618000000084
     708243B555533330003
 - expected_values:
+    RX_ECT_ECM: 93
     RX_EOT: 21
   response: |-
     708102262107B000003
@@ -65,6 +73,7 @@ test_cases:
     7082380788000000085
     708243D5B5B34340000
 - expected_values:
+    RX_ECT_ECM: 93
     RX_EOT: 31
   response: |-
     708102262107B000003
@@ -73,6 +82,7 @@ test_cases:
     7082380468008000085
     70824475A5A38380000
 - expected_values:
+    RX_ECT_ECM: 88
     RX_EOT: 26
   response: |-
     708102262107B000003
@@ -81,6 +91,7 @@ test_cases:
     7082380668006000080
     70824425D5D38380000
 - expected_values:
+    RX_ECT_ECM: 93
     RX_EOT: 25
   response: |-
     708102262107B000003
@@ -89,6 +100,7 @@ test_cases:
     70823801D7FFF000085
     7082441696939390000
 - expected_values:
+    RX_ECT_ECM: 94
     RX_EOT: 28
   response: |-
     708102262107B000003
@@ -97,6 +109,7 @@ test_cases:
     70823802B8000000086
     70824446C6C39390000
 - expected_values:
+    RX_ECT_ECM: 94
     RX_EOT: 56
   response: |-
     708102262107B000003
@@ -105,6 +118,7 @@ test_cases:
     70823814A8004000086
     7082460646441410000
 - expected_values:
+    RX_ECT_ECM: 93
     RX_EOT: 45
   response: |-
     708102262107B000003
@@ -113,6 +127,7 @@ test_cases:
     7082380EB8001000085
     7082455737341410000
 - expected_values:
+    RX_ECT_ECM: 92
     RX_EOT: 53
   response: |-
     708102262107B000003
@@ -121,6 +136,7 @@ test_cases:
     7082381F88008000084
     708245D647546490000
 - expected_values:
+    RX_ECT_ECM: 92
     RX_EOT: 53
   response: |-
     708102262107B000003
@@ -129,6 +145,7 @@ test_cases:
     7082382088007000084
     708245D64754649000F
 - expected_values:
+    RX_ECT_ECM: 93
     RX_EOT: 66
   response: |-
     708102262107B000003
@@ -137,6 +154,7 @@ test_cases:
     70823819A8012000085
     708246A6B6B46460185
 - expected_values:
+    RX_ECT_ECM: 93
     RX_EOT: 53
   response: |-
     708102262107B000003
@@ -145,6 +163,7 @@ test_cases:
     70823817B8006000085
     708245D737347470004
 - expected_values:
+    RX_ECT_ECM: 87
     RX_EOT: 36
   response: |-
     708102262107B000004
@@ -153,6 +172,7 @@ test_cases:
     70823807C800F00007F
     708244C65654242020D
 - expected_values:
+    RX_ECT_ECM: 95
     RX_EOT: 43
   response: |-
     708102262107B000004
@@ -161,6 +181,7 @@ test_cases:
     708238084800A000087
     70824536F6F4242021F
 - expected_values:
+    RX_ECT_ECM: 91
     RX_EOT: 10
   response: |-
     708102262107B000004
@@ -169,6 +190,7 @@ test_cases:
     7082380608006000083
     708243261612D2D04FF
 - expected_values:
+    RX_ECT_ECM: 91
     RX_EOT: 9
   response: |-
     708102262107B000004
@@ -177,6 +199,7 @@ test_cases:
     7082380107FFF000083
     708243164642D2D00A4
 - expected_values:
+    RX_ECT_ECM: 92
     RX_EOT: 9
   response: |-
     708102262107B000004
@@ -185,6 +208,7 @@ test_cases:
     70823800A8003000084
     708243164642D2D0B2A
 - expected_values:
+    RX_ECT_ECM: 95
     RX_EOT: 42
   response: |-
     708102262107B000004
@@ -193,6 +217,7 @@ test_cases:
     7082380A38005000087
     70824526B6E41410000
 - expected_values:
+    RX_ECT_ECM: 95
     RX_EOT: 30
   response: |-
     708102262107B000004
@@ -201,6 +226,7 @@ test_cases:
     7082381168003000087
     7082446696A3F3F0002
 - expected_values:
+    RX_ECT_ECM: 95
     RX_EOT: 33
   response: |-
     708102262107B000004
@@ -209,6 +235,7 @@ test_cases:
     7082380798003000087
     708244965713A390000
 - expected_values:
+    RX_ECT_ECM: 92
     RX_EOT: 41
   response: |-
     708102262107B000004
@@ -217,6 +244,7 @@ test_cases:
     7082380608003000084
     70824515D6C42440000
 - expected_values:
+    RX_ECT_ECM: 94
     RX_EOT: 45
   response: |-
     708102262107B000004
@@ -225,6 +253,7 @@ test_cases:
     7082380C58001000086
     7082455717141410000
 - expected_values:
+    RX_ECT_ECM: 91
     RX_EOT: 35
   response: |-
     708102262107B000004
@@ -233,6 +262,7 @@ test_cases:
     70823802F8005000083
     708244B7E7E41412A29
 - expected_values:
+    RX_ECT_ECM: 95
     RX_EOT: 29
   response: |-
     708102262107B000004
@@ -241,6 +271,7 @@ test_cases:
     7082380A0800A000087
     7082445416E3C3C0001
 - expected_values:
+    RX_ECT_ECM: 95
     RX_EOT: 55
   response: |-
     708102262107B000004
@@ -249,6 +280,7 @@ test_cases:
     7082381818006000087
     708245F616139390000
 - expected_values:
+    RX_ECT_ECM: 94
     RX_EOT: 51
   response: |-
     708102262107B000004
@@ -257,6 +289,7 @@ test_cases:
     70823827C8008000086
     708245B6C6E42420002
 - expected_values:
+    RX_ECT_ECM: 88
     RX_EOT: 29
   response: |-
     708102262107B000004
@@ -265,6 +298,7 @@ test_cases:
     7082380358007000080
     708244583833E3E0227
 - expected_values:
+    RX_ECT_ECM: 96
     RX_EOT: 21
   response: |-
     708102262107B000004
@@ -273,6 +307,7 @@ test_cases:
     708238057800A000088
     708243D326932300000
 - expected_values:
+    RX_ECT_ECM: 33
     RX_EOT: 13
   response: |-
     708102262107B000004
@@ -281,6 +316,7 @@ test_cases:
     70823804B800D000049
     7082435373732320118
 - expected_values:
+    RX_ECT_ECM: 61
     RX_EOT: 13
   response: |-
     708102262107B000005
@@ -289,6 +325,7 @@ test_cases:
     7082380208005000065
     7082435424230300000
 - expected_values:
+    RX_ECT_ECM: 85
     RX_EOT: 6
   response: |-
     708102262107B000005
@@ -297,6 +334,7 @@ test_cases:
     708238000800A00007D
     708242E4E4E2B2B06C6
 - expected_values:
+    RX_ECT_ECM: 91
     RX_EOT: 5
   response: |-
     708102262107B000005
@@ -305,6 +343,7 @@ test_cases:
     7082380008006000083
     708242D50502B2B0B07
 - expected_values:
+    RX_ECT_ECM: 82
     RX_EOT: 40
   response: |-
     708102262107B000005

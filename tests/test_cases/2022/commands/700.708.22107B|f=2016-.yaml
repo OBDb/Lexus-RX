@@ -1,6 +1,7 @@
 command_id: 700.708.22107B|f=2016-
 test_cases:
 - expected_values:
+    RX_ECT_ECM: 75
     RX_EOT: 5
   response: |-
     708102262107B000004
@@ -9,6 +10,7 @@ test_cases:
     70823805D8005000073
     708242D52522B2B0000
 - expected_values:
+    RX_ECT_ECM: 94
     RX_EOT: 56
   response: |-
     708102262107B000004
@@ -17,6 +19,7 @@ test_cases:
     7082381D28002000086
     7082460707041410004
 - expected_values:
+    RX_ECT_ECM: 94
     RX_EOT: 56
   response: |-
     708102262107B000004
@@ -25,6 +28,7 @@ test_cases:
     7082381328003000086
     7082460707041410000
 - expected_values:
+    RX_ECT_ECM: 95
     RX_EOT: 56
   response: |-
     708102262107B000004
@@ -33,6 +37,7 @@ test_cases:
     70823814E8005000087
     70824606E6E41410000
 - expected_values:
+    RX_ECT_ECM: 94
     RX_EOT: 56
   response: |-
     708102262107B000004
