@@ -18,11 +18,8 @@
   ]},
 { "hdr": "700", "rax": "708", "cmd": {"22": "1019"}, "freq": 1, "filter": { "from": 2016 }, "dbgfilter": { "to": 2016, "years": [2018, 2019, 2021, 2024], "from": 2027 },
   "signals": [
-    {"id": "RX_INJECTION", "path": "Engine", "name": "Injection", "fmt": {"len": 8, "map": {
-          "1": { "description": "Direct", "value": "DIRECT" },
-          "2": { "description": "Both",   "value": "BOTH" }
-        }}
-    }
+    {"id": "RX_DIRECT_INJECTION_TIME",   "path": "Engine", "fmt": {           "len": 16, "max": 65.535,                 "div": 1000,                 "unit": "milliseconds" }, "name": "Direct injection duration", "description": "ECM value may persist when injection is inactive. Does not indicate injection mode."},
+    {"id": "RX_DIRECT_INJECTION_TIMING", "path": "Engine", "fmt": {"bix": 16, "len": 16, "max": 3276.7, "min": -3276.8, "div": 10,   "add": -3276.8, "unit": "degrees"      }, "name": "Direct injection timing",   "description": "Crankshaft degrees. Zero may be an inactive or default reading."}
   ]},
 { "hdr": "700", "rax": "708", "cmd": {"22": "102A"}, "freq": 1, "filter": { "from": 2016 }, "dbgfilter": { "to": 2016, "years": [2018, 2019, 2021, 2024], "from": 2027 },
   "signals": [
