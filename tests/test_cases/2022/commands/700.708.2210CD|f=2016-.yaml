@@ -1,14 +1,14 @@
 command_id: 700.708.2210CD|f=2016-
 test_cases:
 - expected_values:
-    RX_LFPS: -2879.7
+    RX_LFPS: 397.1
   response: 708056210CD8F83
 - expected_values:
-    RX_LFPS: -2878.8
+    RX_LFPS: 398
   response: 708056210CD8F8C
 - expected_values:
-    RX_LFPS: -2860.4
+    RX_LFPS: 416.4
   response: 708056210CD9044
 - expected_values:
-    RX_LFPS: -2860.2
+    RX_LFPS: 416.6
   response: 708056210CD9046

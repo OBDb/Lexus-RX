@@ -1,0 +1,10 @@
+command_id: 750.758.2116|t=96,e=2A,ta=2A,fc=1,f=2027-;-2022
+test_cases:
+- expected_values:
+    RX_TT_FL: 32
+    RX_TT_FR: 31
+    RX_TT_RL: 33
+    RX_TT_RR: 32
+  response: |-
+    7582A10076116484749
+    7582A21480000000000

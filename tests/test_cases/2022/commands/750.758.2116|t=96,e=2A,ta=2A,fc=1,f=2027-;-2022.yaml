@@ -1,0 +1,27 @@
+command_id: 750.758.2116|t=96,e=2A,ta=2A,fc=1,f=2027-;-2022
+test_cases:
+- expected_values:
+    RX_TT_FL: 30
+    RX_TT_FR: 35
+    RX_TT_RL: 30
+    RX_TT_RR: 35
+  response: |-
+    7582A10076116464B46
+    7582A214B0000000000
+- expected_values:
+    RX_TT_FL: 31
+    RX_TT_FR: 35
+    RX_TT_RL: 30
+    RX_TT_RR: 35
+  response: |-
+    7582A10076116474B46
+    7582A214B0000000000
+- expected_values:
+    RX_TT_FL: 30
+    RX_TT_FR: 35
+    RX_TT_RL: 30
+    RX_TT_RR: 35
+  response: |-
+    7582A10076130ADADAE
+    7582A10076116464B46
+    7582A214B0000000000

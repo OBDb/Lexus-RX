@@ -1,0 +1,8 @@
+command_id: 7C0.7C8.2113|f=2027-;-2022
+test_cases:
+- expected_values:
+    RX_CLUSTER_SUPPLY_V: 11.9
+  response: 7C803611377
+- expected_values:
+    RX_CLUSTER_SUPPLY_V: 14
+  response: 7C80361138C

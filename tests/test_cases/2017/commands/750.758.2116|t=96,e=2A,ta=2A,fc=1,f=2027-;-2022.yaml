@@ -1,0 +1,52 @@
+command_id: 750.758.2116|t=96,e=2A,ta=2A,fc=1,f=2027-;-2022
+test_cases:
+- expected_values:
+    RX_TT_FL: null
+    RX_TT_FR: null
+    RX_TT_RL: null
+    RX_TT_RR: null
+  response: |-
+    7582A10076116000000
+    7582A21000000000000
+- expected_values:
+    RX_TT_RR: 7
+  response: |-
+    7582A10076116000000
+    7582A212F0000000000
+- expected_values:
+    RX_TT_RL: 1
+  response: |-
+    7582A10076116000029
+    7582A21000000000000
+- expected_values:
+    RX_TT_FL: 40
+    RX_TT_FR: 42
+    RX_TT_RL: 43
+    RX_TT_RR: 40
+  response: |-
+    7582A10076116505253
+    7582A21500000000000
+- expected_values:
+    RX_TT_FL: 41
+    RX_TT_FR: 46
+    RX_TT_RL: 47
+    RX_TT_RR: 42
+  response: |-
+    7582A10076116515657
+    7582A21520000000000
+- expected_values:
+    RX_TT_FL: 42
+    RX_TT_FR: 49
+    RX_TT_RL: 41
+    RX_TT_RR: 44
+  response: |-
+    7582A10076116525951
+    7582A21540000000000
+- expected_values:
+    RX_TT_FL: 45
+    RX_TT_FR: 46
+    RX_TT_RL: 42
+    RX_TT_RR: 48
+  response: |-
+    7582A10076116555652
+    7582A21580000000000

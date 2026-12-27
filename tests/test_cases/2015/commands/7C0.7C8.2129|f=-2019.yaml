@@ -1,0 +1,26 @@
+command_id: 7C0.7C8.2129|f=-2019
+test_cases:
+- expected_values:
+    RX_FLI_VOL: 15.5
+  response: 7C80361291F
+- expected_values:
+    RX_FLI_VOL: 31.5
+  response: 7C80361293F
+- expected_values:
+    RX_FLI_VOL: 42.5
+  response: 7C803612955
+- expected_values:
+    RX_FLI_VOL: 43
+  response: 7C803612956
+- expected_values:
+    RX_FLI_VOL: 47.5
+  response: 7C80361295F
+- expected_values:
+    RX_FLI_VOL: 48
+  response: 7C803612960
+- expected_values:
+    RX_FLI_VOL: 61
+  response: 7C80361297A
+- expected_values:
+    RX_FLI_VOL: 65.5
+  response: 7C803612983

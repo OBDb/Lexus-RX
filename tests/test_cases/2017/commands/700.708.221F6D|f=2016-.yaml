@@ -3,6 +3,7 @@ test_cases:
 - expected_values:
     RX_HFP_ACTUAL: 14720
     RX_HFP_TARGET: 0
+    RX_LFP_TARGET: 400
     RX_LOW_FUEL_PRESSURE: 410
   response: |-
     708100E621F6D1B0000
@@ -11,6 +12,7 @@ test_cases:
 - expected_values:
     RX_HFP_ACTUAL: 15830
     RX_HFP_TARGET: 0
+    RX_LFP_TARGET: 400
     RX_LOW_FUEL_PRESSURE: 390
   response: |-
     708100E621F6D1B0000
@@ -19,6 +21,7 @@ test_cases:
 - expected_values:
     RX_HFP_ACTUAL: 16760
     RX_HFP_TARGET: 0
+    RX_LFP_TARGET: 300
     RX_LOW_FUEL_PRESSURE: 290
   response: |-
     708100E621F6D1B0000
@@ -27,6 +30,7 @@ test_cases:
 - expected_values:
     RX_HFP_ACTUAL: 25480
     RX_HFP_TARGET: 0
+    RX_LFP_TARGET: 300
     RX_LOW_FUEL_PRESSURE: 310
   response: |-
     708100E621F6D1B0000
@@ -35,6 +39,7 @@ test_cases:
 - expected_values:
     RX_HFP_ACTUAL: 25830
     RX_HFP_TARGET: 0
+    RX_LFP_TARGET: 300
     RX_LOW_FUEL_PRESSURE: 290
   response: |-
     708100E621F6D1B0000
@@ -43,6 +48,7 @@ test_cases:
 - expected_values:
     RX_HFP_ACTUAL: 2350
     RX_HFP_TARGET: 2370
+    RX_LFP_TARGET: 640
     RX_LOW_FUEL_PRESSURE: 640
   response: |-
     708100E621F6D1B00ED
@@ -51,6 +57,7 @@ test_cases:
 - expected_values:
     RX_HFP_ACTUAL: 1570
     RX_HFP_TARGET: 2400
+    RX_LFP_TARGET: 400
     RX_LOW_FUEL_PRESSURE: 400
   response: |-
     708100E621F6D1B00F0
@@ -59,6 +66,7 @@ test_cases:
 - expected_values:
     RX_HFP_ACTUAL: 2230
     RX_HFP_TARGET: 2550
+    RX_LFP_TARGET: 400
     RX_LOW_FUEL_PRESSURE: 370
   response: |-
     708100E621F6D1B00FF
@@ -67,6 +75,7 @@ test_cases:
 - expected_values:
     RX_HFP_ACTUAL: 7600
     RX_HFP_TARGET: 7350
+    RX_LFP_TARGET: 470
     RX_LOW_FUEL_PRESSURE: 470
   response: |-
     708100E621F6D1B02DF
@@ -75,6 +84,7 @@ test_cases:
 - expected_values:
     RX_HFP_ACTUAL: 18070
     RX_HFP_TARGET: 17920
+    RX_LFP_TARGET: 400
     RX_LOW_FUEL_PRESSURE: 390
   response: |-
     708100E621F6D1B0700
