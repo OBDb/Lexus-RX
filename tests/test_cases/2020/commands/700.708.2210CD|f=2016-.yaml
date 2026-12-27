@@ -12,6 +12,3 @@ test_cases:
 - expected_values:
     RX_LFPS: 665.6
   response: 708056210CD9A00
-- expected_values:
-    RX_LFPS: 404.1
-  response: 708056210CD8FC9

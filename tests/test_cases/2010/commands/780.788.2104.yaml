@@ -1,0 +1,11 @@
+command_id: 780.788.2104
+test_cases:
+- expected_values:
+    RX_BUCKLE_CODE: 2
+  response: '78806610402020102'
+- expected_values:
+    RX_BUCKLE_CODE: 1
+  response: 78806610402FF0101
+- expected_values:
+    RX_BUCKLE_CODE: 2
+  response: 78806610402FF0102

@@ -1,0 +1,8 @@
+command_id: 7C0.7C8.2121|f=2027-;-2022
+test_cases:
+- expected_values:
+    RX_CLUSTER_SPEED: 0
+  response: 7C803612100
+- expected_values:
+    RX_CLUSTER_SPEED: 115
+  response: 7C803612173

@@ -1,0 +1,26 @@
+command_id: 7B0.7B8.221006|f=2018-
+test_cases:
+- expected_values:
+    RX_MASTER_CYL_SENSOR_T: 19
+  response: 7B8056210066300
+- expected_values:
+    RX_MASTER_CYL_SENSOR_T: 20
+  response: 7B8056210066400
+- expected_values:
+    RX_MASTER_CYL_SENSOR_T: 21
+  response: 7B8056210066500
+- expected_values:
+    RX_MASTER_CYL_SENSOR_T: 27
+  response: 7B8056210066B00
+- expected_values:
+    RX_MASTER_CYL_SENSOR_T: 28
+  response: 7B8056210066C00
+- expected_values:
+    RX_MASTER_CYL_SENSOR_T: 29
+  response: 7B8056210066D00
+- expected_values:
+    RX_MASTER_CYL_SENSOR_T: 30
+  response: 7B8056210066E00
+- expected_values:
+    RX_MASTER_CYL_SENSOR_T: 34
+  response: 7B8056210067200

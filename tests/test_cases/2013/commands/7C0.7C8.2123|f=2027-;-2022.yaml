@@ -1,0 +1,11 @@
+command_id: 7C0.7C8.2123|f=2027-;-2022
+test_cases:
+- expected_values:
+    RX_CLUSTER_COOLANT_T: 49.5
+  response: '7C8 03 61 23 63 '
+- expected_values:
+    RX_CLUSTER_COOLANT_T: 31
+  response: 7C80361233E
+- expected_values:
+    RX_CLUSTER_COOLANT_T: 98.5
+  response: 7C8036123C5
