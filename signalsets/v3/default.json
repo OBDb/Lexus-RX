@@ -899,6 +899,10 @@
     {"id": "RX_INTERNAL_RESISTANCE_R13", "path": "Engine", "fmt": {"bix": 216, "len": 8, "max": 255, "unit": "megaohms" }, "name": "Internal resistance 13"},
     {"id": "RX_INTERNAL_RESISTANCE_R14", "path": "Engine", "fmt": {"bix": 224, "len": 8, "max": 255, "unit": "megaohms" }, "name": "Internal resistance 14"},
     {"id": "RX_INTERNAL_RESISTANCE_R15", "path": "Engine", "fmt": {"bix": 232, "len": 8, "max": 255, "unit": "megaohms" }, "name": "Internal resistance 15"}
+  ]},
+{ "hdr": "7E2", "rax": "7EA", "dbg": true, "cmd": {"21": "B8"}, "freq": 30,
+  "signals": [
+    {"id": "RX_21B8_RAW", "path": "ECU", "fmt": { "len": 24, "max": 16777215, "unit": "scalar" }, "name": "Raw reply 21B8, bytes 1–3"}
   ]}
 ],
 "synthetics": [
