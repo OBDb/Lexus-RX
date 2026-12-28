@@ -62,7 +62,7 @@
   ]},
 { "hdr": "700", "rax": "708", "cmd": {"22": "106A"}, "freq": 1, "filter": { "from": 2016 }, "dbgfilter": { "to": 2016, "years": [2018, 2019, 2021, 2024], "from": 2027 },
   "signals": [
-    {"id": "RX_FP_DUTY_RATIO", "path": "Fuel", "fmt": { "len": 16, "max": 3996.0365853659, "mul": 0.0609756098, "unit": "kilopascal" }, "name": "Fuel pump duty ratio"}
+    {"id": "RX_FP_DUTY_RATIO", "path": "Fuel", "fmt": { "len": 16, "max": 3996.0366, "mul": 0.0609756098, "unit": "kilopascal" }, "name": "Fuel pump duty ratio"}
   ]},
 { "hdr": "700", "rax": "708", "cmd": {"22": "106C"}, "freq": 1, "filter": { "from": 2016 }, "dbgfilter": { "to": 2016, "years": [2018, 2019, 2021, 2024], "from": 2027 },
   "signals": [
