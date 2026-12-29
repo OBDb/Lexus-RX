@@ -207,7 +207,7 @@
   "signals": [
     {"id": "RX_ELECTRIC_WATER_PUMP", "path": "Engine", "fmt": { "len": 8, "max": 10200, "mul": 40, "unit": "rpm" }, "name": "Electric water pump"}
   ]},
-{ "hdr": "700", "rax": "708", "cmd": {"22": "282C"}, "freq": 1, "filter": { "from": 20232 },
+{ "hdr": "700", "rax": "708", "dbg": true, "cmd": {"22": "282C"}, "freq": 1, "filter": { "from": 20232 },
   "signals": [
     {"id": "RX_COOLANT_VALVE_1_CLOSE", "path": "Engine", "fmt": {"bix": 15, "len": 1, "max": 1, "unit": "noyes" }, "name": "Coolant water route switching valve 1, closed?"}
   ]},
@@ -389,7 +389,7 @@
   "signals": [
     {"id": "RX_CLUSTER_COOLANT_T", "path": "Engine", "fmt": { "len": 8, "max": 127.5, "div": 2, "unit": "celsius" }, "name": "Cluster-reported engine coolant temperature"}
   ]},
-{ "hdr": "7C0", "rax": "7C8", "cmd": {"21": "29"}, "freq": 1, "filter": { "to": 2019 }, "dbgfilter": { "to": 2009, "years": [2011, 2012, 2014, 2016, 2018] },
+{ "hdr": "7C0", "rax": "7C8", "cmd": {"21": "29"}, "freq": 1, "filter": { "to": 2019 }, "dbgfilter": { "to": 2009, "years": [2011, 2012, 2014, 2016], "from": 2018 },
   "signals": [
     {"id": "RX_FLI_VOL", "path": "Fuel", "fmt": { "len": 8, "max": 127.5, "div": 2, "unit": "liters" }, "name": "Fuel level, volume", "suggestedMetric": "fuelTankLevel", "description": "Instantaneous sender estimate. Brief zero readings can occur with fuel remaining."}
   ]},
@@ -629,7 +629,7 @@
   "signals": [
     {"id": "RX_ODO_1FA6", "path": "Trips", "fmt": { "len": 32, "max": 429496729.5, "div": 10, "unit": "kilometers" }, "name": "Odometer"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"21": "01"}, "freq": 1, "filter": { "to": 2011 }, "dbgfilter": { "to": 2005, "years": [2007, 2009] },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"21": "01"}, "freq": 1, "filter": { "to": 2011 }, "dbgfilter": { "to": 2005, "years": [2007, 2009], "from": 2011 },
   "signals": [
     {"id": "RX_CALCULATED_LOAD_7E0_V2",      "path": "Engine",   "fmt": {            "len": 8,  "max": 100,                  "mul": 100, "div": 255,               "unit": "percent"           }, "name": "Calculated load_7e0"},
     {"id": "RX_VEHICLE_LOAD_V2",             "path": "Engine",   "fmt": {"bix": 8,   "len": 16, "max": 100,                  "mul": 100, "div": 65535,             "unit": "percent"           }, "name": "Vehicle load"},
@@ -651,7 +651,7 @@
     {"id": "RX_TIME_AFTER_DTC_CLEARED_V2",   "path": "Engine",   "fmt": {"bix": 184, "len": 16, "max": 65535,                                                      "unit": "minutes"           }, "name": "Time after DTC cleared"},
     {"id": "RX_BATTERY_VOLTAGE_V2",          "path": "Battery",  "fmt": {"bix": 200, "len": 16, "max": 65.535,                           "div": 1000,              "unit": "volts"             }, "name": "Battery voltage"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"21": "01"}, "freq": 1, "filter": { "from": 2012 }, "dbgfilter": { "years": [2014, 2016, 2017, 2018, 2019, 2020, 2021], "from": 2023 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"21": "01"}, "freq": 1, "filter": { "from": 2012 }, "dbgfilter": { "to": 2012, "years": [2014, 2016, 2017, 2018, 2019, 2020, 2021], "from": 2023 },
   "signals": [
     {"id": "RX_CALCULATED_LOAD_7E0",      "path": "Engine",   "fmt": {            "len": 8,  "max": 100,                  "mul": 100, "div": 255,               "unit": "percent"           }, "name": "Calculated load_7e0"},
     {"id": "RX_VEHICLE_LOAD",             "path": "Engine",   "fmt": {"bix": 8,   "len": 16, "max": 100,                  "mul": 100, "div": 65535,             "unit": "percent"           }, "name": "Vehicle load"},
