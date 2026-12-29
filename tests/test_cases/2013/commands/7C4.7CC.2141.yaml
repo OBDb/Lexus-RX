@@ -1,6 +1,18 @@
 command_id: 7C4.7CC.2141
 test_cases:
 - expected_values:
+    RX_AIR_MIX_SERVO_ACT_D: 5
+    RX_AIR_MIX_SERVO_TARG_D: 5
+  response: 7CC066141050504FF
+- expected_values:
+    RX_AIR_MIX_SERVO_ACT_D: 22
+    RX_AIR_MIX_SERVO_TARG_D: 22
+  response: 7CC066141161604FF
+- expected_values:
+    RX_AIR_MIX_SERVO_ACT_D: 28
+    RX_AIR_MIX_SERVO_TARG_D: 28
+  response: 7CC0661411C1C04FF
+- expected_values:
     RX_AIR_MIX_SERVO_ACT_D: 52
     RX_AIR_MIX_SERVO_TARG_D: 52
   response: 7CC066141343404FF
