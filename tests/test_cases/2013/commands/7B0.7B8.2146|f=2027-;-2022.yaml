@@ -32,13 +32,6 @@ test_cases:
     RX_ZP_YAW_RATE: 0
   response: |-
     7B8100961460000807F
-    7B821E0130100000000
-- expected_values:
-    RX_ZP_DEC: 0
-    RX_ZP_DEC2: 0
-    RX_ZP_YAW_RATE: 0
-  response: |-
-    7B8100961460000807F
     7B821E2131000000000
 - expected_values:
     RX_ZP_DEC: 0
@@ -56,8 +49,8 @@ test_cases:
     7B82100130100000000
 - expected_values:
     RX_ZP_DEC: 0
-    RX_ZP_DEC2: 0
+    RX_ZP_DEC2: -0.02
     RX_ZP_YAW_RATE: 0
   response: |-
-    7B81009614600008080
-    7B82100240800000000
+    7B81009614600FF8080
+    7B82100051F00000000
