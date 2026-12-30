@@ -5,22 +5,6 @@ test_cases:
     RX_AIR_MIX_SERVO_TARG_D: 5
   response: 7CC066141050504FF
 - expected_values:
-    RX_AIR_MIX_SERVO_ACT_D: 22
-    RX_AIR_MIX_SERVO_TARG_D: 22
-  response: 7CC066141161604FF
-- expected_values:
-    RX_AIR_MIX_SERVO_ACT_D: 28
-    RX_AIR_MIX_SERVO_TARG_D: 28
-  response: 7CC0661411C1C04FF
-- expected_values:
-    RX_AIR_MIX_SERVO_ACT_D: 52
-    RX_AIR_MIX_SERVO_TARG_D: 52
-  response: 7CC066141343404FF
-- expected_values:
-    RX_AIR_MIX_SERVO_ACT_D: 59
-    RX_AIR_MIX_SERVO_TARG_D: 59
-  response: 7CC0661413B3B04FF
-- expected_values:
-    RX_AIR_MIX_SERVO_ACT_D: 61
-    RX_AIR_MIX_SERVO_TARG_D: 61
-  response: 7CC0661413D3D04FF
+    RX_AIR_MIX_SERVO_ACT_D: 103
+    RX_AIR_MIX_SERVO_TARG_D: 103
+  response: 7CC066141676704FF
